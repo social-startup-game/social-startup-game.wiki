@@ -15,3 +15,7 @@ Right now, an exploit hits and resolved immediately, but this is not very realis
 Make explicit the goals by which the player is evaluated (win or lose). We have to do this in the code anyway, and we can give the player feedback about progress (e.g. a target line on the users graph).
 
 ## Put game logo on the credits page
+
+## Use a texture atlas
+
+This might solve the various problems and general ugliness of the current image/tile issues.
