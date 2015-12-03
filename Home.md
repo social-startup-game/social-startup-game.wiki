@@ -6,8 +6,6 @@ Right now, an exploit hits and resolved immediately, but this is not very realis
 
 ## Revise line graph
 
-* The line graph starts flat, but this is hard to intuit. It should move out from the left first, and then become a [sparkline](https://en.wikipedia.org/wiki/Sparkline).
-
 * Mark important events on the graph, such as the release of a new feature or the identification of an exploit.
 
 ## Explicit goals
